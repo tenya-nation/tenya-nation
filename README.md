@@ -8,7 +8,7 @@ $${\space \color{#e0e0e0}JOIN \space \color{#e0e0e0}THE \space \color{#e0e0e0}TE
 <img height="400" alt="" src="https://files.catbox.moe/13ipfe.png" />
 </div>
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[TENYA NATION DISCORD!](https://discord.gg/5ZcBB5Arww)⠀⠀⠀[TENYA NATION STRAWPAGE!](https://rentry.co/dan-vs)
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[TENYA NATION DISCORD!](https://discord.gg/5ZcBB5Arww)⠀⠀⠀[TENYA NATION STRAWPAGE!](https://rentry.co/dan-vs)
 
 <div align="center">
 </div>
