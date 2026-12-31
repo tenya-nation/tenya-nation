@@ -15,11 +15,11 @@ $${\space \color{#e0e0e0}JOIN \space \color{#e0e0e0}THE \space \color{#e0e0e0}TE
 </details>
 <details align="center">
 <summary>ㅤ ${\textsf{\color{#e0e0e0}Some things to know about me}}$ !! </summary>
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/fa60fe95.gif?v=49efbe4c"></a>ㅤ» 
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/c58e2fb3.gif?v=49efbe4c"></a>ㅤ»
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/225f0b76.png?v=49efbe4c"></a>ㅤ» 
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery92/e9c997f9.gif?v=49efbe4c"></a>ㅤ»
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/e7cccd33.gif?v=49efbe4c"></a>ㅤ»
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/1ad1ffa9.gif?v=49efbe4c"></a>ㅤ»
-  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery92/f350952d.gif?v=3fc8f5cd"></a>ㅤ»
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/fa60fe95.gif?v=49efbe4c"></a>ㅤ»  <br>
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/c58e2fb3.gif?v=49efbe4c"></a>ㅤ» <br>
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/225f0b76.png?v=49efbe4c"></a>ㅤ» <br>
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery92/e9c997f9.gif?v=49efbe4c"></a>ㅤ» <br>
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/e7cccd33.gif?v=49efbe4c"></a>ㅤ» <br>
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery11/1ad1ffa9.gif?v=49efbe4c"></a>ㅤ» <br>
+  <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery92/f350952d.gif?v=3fc8f5cd"></a>ㅤ» <br>
 </details>
