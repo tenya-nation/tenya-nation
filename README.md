@@ -1,17 +1,14 @@
 *****
 
 $${\space \color{#949494}JOIN \space \color{#949494}THE \space \color{#949494}TENYA \space \color{#949494}NATION!!}$$
-$${\space \color{#949494}taste \space \color{#949494}the \space \color{#949494}back \space \color{#949494}of \space \color{#949494}my \space \color{#949494}palm!}$$
-$${\space \color{#949494}"But \space \color{#949494}you \space \color{#949494}ain't \space \color{#949494}my \space \color{#949494}daddy!"}$$
-$${\space \color{#e0e0e0}Nah, \space \color{#e0e0e0}but \space \color{#e0e0e0}I'm \space \color{#e0e0e0}doin' \space\color{#e0e0e0}ya \space \color{#e0e0e0}mom! }$$
+$${\space \color{#949494}JOIN \space \color{#949494}THE \space \color{#949494}TENYA \space \color{#949494}NATION!!}$$
+$${\space \color{#e0e0e0}JOIN \space \color{#e0e0e0}THE \space \color{#e0e0e0}TENYA \space \color{#e0e0e0}NATION!!}$$
 
 <div align = center>
 <img height="400" alt="" src="https://files.catbox.moe/13ipfe.png" />
 </div>
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[Atabook](https://zydr4t3.atabook.org/)⠀⠀⠀[Commissions](https://ko-fi.com/zydr4t3/commissions)⠀⠀⠀[Rentry](https://rentry.co/dan-vs)
-
-******
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[JOIN THE TENYA NATION DISCORD!](https://ko-fi.com/zydr4t3/commissions)⠀⠀⠀[READ THE TENYA NATION STRAWPAGE](https://rentry.co/dan-vs)
 
 <div align="center">
 </div>
